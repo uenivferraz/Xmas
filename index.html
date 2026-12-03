@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12382e">
+  <meta name="description" content="Open 31 festive gifts with practical marketing ideas and tools for your small business.">
+  <title>31 Days of Small Business Marketing | UENI</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./gifts.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <span class="wordmark">UENI</span>
+      <span>December Calendar</span>
+    </div>
+    <div class="hero">
+      <span class="hero-ornament left" aria-hidden="true"></span>
+      <span class="hero-ornament right" aria-hidden="true"></span>
+      <div class="hero-copy">
+        <h1>31 Days of Small Business Marketing</h1>
+        <p>Pick any gift to reveal a marketing tip or tool.</p>
+      </div>
+    </div>
+  </header>
+  <main class="calendar">
+    <p class="sr-only" id="calendar-help">All 31 gifts are available in any order.</p>
+    <ol class="gift-grid" id="gift-grid" aria-label="December gifts" aria-describedby="calendar-help"></ol>
+    <p class="credit">Created by Vitor Ferraz<br><a href="mailto:v.ferraz@ueni.com">v.ferraz@ueni.com</a></p>
+    <noscript><p>Enable JavaScript to open the gifts.</p></noscript>
+  </main>
+
+  <dialog id="gift-dialog" class="gift-dialog" aria-labelledby="dialog-day">
+    <div class="dialog-layout">
+      <header class="dialog-header">
+        <h2 id="dialog-day"></h2>
+        <button type="button" id="close-dialog" class="close-button" aria-label="Close gift" autofocus>×</button>
+      </header>
+      <div id="reveal-art" class="reveal-art" aria-hidden="true">
+        <div class="reveal-glow"></div>
+        <div class="particles"><i>✦</i><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i></div>
+        <div class="reveal-gift">
+          <div class="reveal-box"></div>
+          <div class="reveal-lid"><span class="bow"></span></div>
+        </div>
+      </div>
+      <p class="sr-only" id="reveal-status" role="status"></p>
+      <div id="gift-details" class="gift-details" hidden>
+        <h3 id="gift-title"></h3>
+        <p class="gift-tool" id="gift-tool"></p>
+        <h4>How to use it</h4>
+        <p id="gift-instructions"></p>
+        <h4>Why it matters</h4>
+        <p id="gift-benefit"></p>
+        <p class="gift-access" id="gift-access"></p>
+      </div>
+      <footer class="dialog-actions" id="dialog-actions" hidden>
+        <button type="button" class="replay" id="replay" hidden>Replay animation</button>
+        <a class="gift-action" id="gift-link" target="_blank" rel="noopener noreferrer"><span id="gift-action-label"></span><span class="sr-only"> (opens in a new tab)</span></a>
+      </footer>
+    </div>
+  </dialog>
+</body>
+</html>
